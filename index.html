@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="icon" href="Imagenes/Logo.jpg" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Beat Wear - Inicio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Fondo para el HERO */
+    .hero {
+      height: 100vh;
+      background: url("Imagenes/coleccion.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    /* Capa oscura para que resalte el texto */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.45);
+      z-index: 1;
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 2;
+      color: #fff; /* letras blancas */
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      letter-spacing: 2px;
+      color: #fff; /* fuerza blanco */
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: #fff; /* blanco */
+    }
+
+    .btn {
+      background: #fff; /* botón blanco */
+      color: #111; /* texto negro para contraste */
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ddd;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Urban Beat Wear</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="categorias.html">Categorías</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Moda que Define Tu Esencia</h1>
+      <p>Elegancia lujosa con esencia atemporal</p>
+      <a href="categorias.html" class="btn">Ver Productos</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Urban Beat Wear | Elegancia en cada detalle</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.querySelector(".nav-links");
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

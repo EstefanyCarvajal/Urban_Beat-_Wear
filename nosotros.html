@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" href="Imagenes/Logo.jpg" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nosotros - Urban Beat Wear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Urban Beat Wear</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="categorias.html">Categorías</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+  </header>
+
+  <!-- SECCION SOBRE NOSOTROS -->
+  <section class="about" style="background: url('Imagenes/luxury-background.jpg') center/cover no-repeat; padding: 7rem 2rem; color: #111;">
+    <div class="about-content">
+      <h2>Sobre Nosotros</h2>
+      <p>
+        Urban Luxury nace de la fusión entre la moda urbana y la sofisticación atemporal. 
+        Nuestro compromiso es ofrecer accesorios únicos que transmiten fuerza, carácter y distinción. 
+        Cada pieza refleja pasión por el diseño, innovación y atención al detalle. 
+        Trabajamos con materiales de la más alta calidad y nos inspiramos en tendencias globales, 
+        para que cada accesorio complemente tu estilo y cuente una historia de lujo y personalidad.
+      </p>
+      <p>
+        Creemos que la elegancia no es solo apariencia, sino actitud, confianza y autenticidad. 
+        Cada producto está pensado para quienes buscan destacarse con sofisticación. 
+        Nuestro equipo selecciona cuidadosamente cada colección, asegurando exclusividad y detalle en cada accesorio.
+      </p>
+
+      <!-- SECCION DE VALORES CON IMAGENES -->
+      <div class="values">
+        <div class="value-card">
+          <img src="Imagenes/VIP.jpg" >
+          <h4>Exclusividad</h4>
+        </div>
+        <div class="value-card">
+          <img src="Imagenes/premiun.jpg" >
+          <h4>Calidad Premium</h4>
+        </div>
+        <div class="value-card">
+          <img src="Imagenes/persona.jpg" >
+          <h4>Inspiración Global</h4>
+        </div>
+        <div class="value-card">
+          <img src="Imagenes/inspiracion.jpg" >
+          <h4>Diseño Elegante</h4>
+        </div>
+      </div>
+
+      
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Urban Beat Wear | Elegancia en cada detalle</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.querySelector(".nav-links");
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

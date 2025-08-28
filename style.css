@@ -1,0 +1,357 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", serif;
+}
+
+body {
+  color: #111; /* negro principal */
+  background: #e0cda9; /* beige fuerte dominante */
+}
+
+/* ===== NAV ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(224,205,169,0.95); /* beige fuerte semi-transparente */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  z-index: 1000;
+  border-bottom: 2px solid #c4a484;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #111;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #333;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.05)), #e0cda9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #111;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+  color: #111;
+}
+
+.hero p {
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.btn {
+  background: #111;
+  color: #fff;
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #333;
+  color: #f5f0e6;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* ===== COLECCION ===== */
+.highlight {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: #e0cda9; /* beige fuerte */
+  border-top: 4px solid #c4a484;
+  border-bottom: 4px solid #c4a484;
+  box-shadow: inset 0 0 40px rgba(0,0,0,0.05);
+}
+
+.highlight h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.highlight p {
+  color: #333;
+}
+
+.highlight-img img {
+  width: 80%;
+  max-width: 650px;
+  border-radius: 25px;
+  margin-top: 2rem;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+
+/* ===== CATEGORIAS ===== */
+.categories {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: #e0cda9; /* beige fuerte */
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  background: #fff;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  position: absolute;
+  bottom: 60px;
+  left: 20px;
+  color: #111;
+  background: rgba(224,205,169,0.9);
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.card p {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #111;
+  font-size: 0.95rem;
+  width: 90%;
+  background: rgba(224,205,169,0.7);
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+}
+
+/* ===== ABOUT ===== */
+.about {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: #e0cda9;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #111;
+  letter-spacing: 2px;
+}
+
+.about-content {
+  background: rgba(255, 245, 230, 0.85);
+  padding: 3rem;
+  border-radius: 20px;
+  max-width: 1000px;
+  margin: auto;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.about-content p {
+  font-size: 1.2rem; /* más grande */
+  line-height: 1.8;  /* más aire entre líneas */
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== VALORES CON IMAGENES ===== */
+.values {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.value-card {
+  text-align: center;
+  margin: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.value-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  margin-bottom: 0.5rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.value-card h4 {
+  font-size: 1.1rem;
+  color: #111;
+  margin-top: 0.3rem;
+}
+
+.value-card:hover img {
+  transform: scale(1.1); /* efecto zoom al pasar el mouse */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ===== IMAGEN CENTRAL SOBRE NOSOTROS ===== */
+.about-image {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.about-image img {
+  width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: #e0cda9;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  padding: 1rem;
+  border: 1px solid #c4a484;
+  border-radius: 20px;
+  background: #fff;
+  color: #111;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #888;
+}
+
+button {
+  background: #111;
+  color: #fff;
+  padding: 1rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #333;
+  color: #f5f0e6;
+  box-shadow: 0 0 15px rgba(0,0,0,0.25);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #c4a484; /* beige oscuro elegante */
+  color: #111;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  border-top: 2px solid #111;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #e0cda9;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 1rem;
+  }
+  
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .card img {
+    height: 300px;
+  }
+
+  .value-card img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .value-card h4 {
+    font-size: 1rem;
+  }
+}
+
